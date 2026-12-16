@@ -60,7 +60,7 @@ display: none !important;
 }
 
 /*StatusWindow*/
-.kxIUFo {
+.bCMsTj {
   display: var(--statusWindow-display);
 }
 
@@ -123,13 +123,13 @@ div[tabindex="0"]>div:nth-child(1)>div>div>div>div>div>div>img + div {
 }
 
 /*ScreenPanel*/
-div[class="sc-iuhWPH cpebUA"] >img, div[class="sc-iuhWPH gfjYxJ"] > img{
+div[class="sc-hcupWT dsDiln"] >img, div[class="sc-hcupWT eeIKgS"] > img{
   display: var(--screenPanel-display) !important;
   position: absolute !important;
 }
 
 /*MarkerPanel*/
-div[class="sc-ezjsFQ htBLHK"] > img, div[class="sc-ezjsFQ dcffhj"] > img {
+div[class="sc-haTinS grpBhX"] > img, div[class="sc-haTinS kdnupu"] > img {
   display: var(--markerPanel-display);
 }
 
@@ -149,7 +149,7 @@ figure[tabindex="-1"] >span{
 }
 
 /*Card*/
-div[class="sc-iiBnab jcIhOK"] > img{
+div[class="sc-ekrfSW fvsIIB"] > img{
   display: var(--card-display) !important;
 }
 
