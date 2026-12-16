@@ -124,7 +124,7 @@ div[tabindex="0"]>div:nth-child(1)>div>div>div>div>div>div>img + div {
 
 /*ScreenPanel*/
 div[class="sc-hcupWT dsDiln"] > img,
-div[class="sc-hcupWT eeIKgS"]> img,
+div[class="sc-hcupWT eeIKgS"]> div,
 div[class="sc-hcupWT eeIKgS"] > img{
   display: var(--screenPanel-display) !important;
   position: absolute !important;
