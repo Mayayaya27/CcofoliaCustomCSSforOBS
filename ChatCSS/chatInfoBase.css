@@ -38,7 +38,7 @@
 
   --panel-background: transparent;
 
-  --display-all: flex;
+  --display-all: none;
 
     /*Use Here for SetPositions*/
   /*.MuiDrawer-paper > [role="log"] > div:last-child*/
@@ -241,7 +241,6 @@ background: var(--panel-background);
 }
 
 div[data-index] {
-  display: var(--display-all);
   height: auto !important;
   min-height: var(--icon-min-height, auto) !important;
   position: var(--item-position, static) !important;
@@ -249,6 +248,7 @@ div[data-index] {
 }
 
 div[data-index] > div {
+  display: var(--display-all);
   width: var(--width) !important;
   margin: var(--window-margin);
 }
