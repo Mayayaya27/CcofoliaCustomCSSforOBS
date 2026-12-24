@@ -320,7 +320,7 @@ border-style: var(--chat-border) !important;
   height: 100% !important;
 }
 
-.MuiList-root>div:nth-child(1)>div {
+.MuiList-root {
   bottom: var(--item-bottom);
   top: var(--item-top) !important;
 }
