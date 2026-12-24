@@ -101,8 +101,7 @@
   --text-overflow: hidden;
   --text-z-index: inherit;
 
-  --item-top: auto;
-  --item-bottom: 0;
+  --log-margin-top: auto;
 }
 
 .MuiDrawer-root>.MuiPaper-root {
@@ -205,18 +204,6 @@ hr {
   background: var(--panel-background);
 }
 
-/*SetPositions*/
-.MuiList-root>div {
-  position: var(--set-position) !important;
-}
-
-/*SetPositions*/
-.MuiList-root>div>div {
-  align-items: var(--set-align-items);
-  display: var(--set-display);
-  justify-content: var(--set-justify-content);
-}
-
 .MuiTypography-body2 {
   font-size: var(--font-size);
   font-weight: var(--contents-font-weight) !important;
@@ -228,19 +215,6 @@ hr {
   margin-bottom: var(--textbox-bottom-margin);
   margin-right: var(--textbox-right-margin);
   margin-left: var(--textbox-left-margin);
-}
-
-.MuiDrawer-paper > [role="log"] > div:last-child {
-  position: var(--last-child-position);
-  flex: var(--last-child-flex) !important;
-}
-
-.MuiDrawer-paper > [role="log"] > div:last-child > div {
-  position: var(--last-child-div-position);
-  transform: var(--last-child-div-transform) !important;
-  height: var(--last-child-div-height) !important;
-  display: var(--last-child-div-display) !important;
-  flex-direction: var(--last-child-div-flex-direction) !important;
 }
 
 /* 1件分のメッセージ（data-index の直下が ListItem） */
@@ -317,13 +291,15 @@ p.MuiListItemText-secondary {
   border-style: var(--chat-border) !important;
 }
 
-.MuiList-root>div:nth-child(1) {
-  height: 100% !important;
+/* ログを下詰めにする（メッセージが少ないとき下に寄る。上詰めにしたい場合は --log-margin-top: 0） */
+.MuiList-root[role="log"] {
+  display: flex;
+  flex-direction: column;
 }
 
-.MuiList-root>div:nth-child(1)>div {
-  bottom: var(--item-bottom);
-  top: var(--item-top) !important;
+.MuiList-root[role="log"] > div:first-child {
+  margin-top: var(--log-margin-top, auto);
+  flex-shrink: 0;
 }
 
 /*ScreenPanel / MarkerPanel（base.css のハッシュ付きクラスに依存しない版）
