@@ -240,17 +240,20 @@ background: var(--panel-background);
   flex-direction: var(--last-child-div-flex-direction) !important;
 }
 
-.MuiList-root>div:nth-child(1)>div {
+div[data-index] {
   display: var(--display-all);
   height: auto !important;
   min-height: var(--icon-min-height, auto) !important;
-  width: var(--width) !important;
   position: var(--item-position, static) !important;
   flex-shrink: 0;
+}
+
+div[data-index] > div {
+  width: var(--width) !important;
   margin: var(--window-margin);
 }
 
-.MuiList-root>div:nth-child(1)>div>div>div:not(:has(.MuiAvatar-root img)) {
+div[data-index]>div:nth-child(1)>div:not(:has(.MuiAvatar-root img)) {
   min-height: auto !important;
 }
 
