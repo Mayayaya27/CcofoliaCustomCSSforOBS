@@ -240,7 +240,7 @@ background: var(--panel-background);
   flex-direction: var(--last-child-div-flex-direction) !important;
 }
 
-.MuiList-root>div:nth-child(1)>div>div>div {
+.MuiList-root>div:nth-child(1)>div {
   display: var(--display-all);
   height: auto !important;
   min-height: var(--icon-min-height, auto) !important;
