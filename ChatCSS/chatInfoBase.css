@@ -38,7 +38,7 @@
 
   --panel-background: transparent;
 
-  --display-all: none;
+  --display-all: flex;
 
     /*Use Here for SetPositions*/
   /*.MuiDrawer-paper > [role="log"] > div:last-child*/
