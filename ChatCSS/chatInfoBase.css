@@ -9,7 +9,7 @@
 
   --f-s-m-c-display: none !important;
   --foreground-display: none !important;
-  --screenPanel-display: none !important;
+  --screenPanel-display: none !important!;
   --markerPanel-display: none !important;
   --charaIcon-display: none !important;
   --background-display: none !important;
@@ -40,17 +40,17 @@
 
   --display-all: flex;
 
-  /*Use Here for SetPositions*/
+    /*Use Here for SetPositions*/
   /*.MuiDrawer-paper > [role="log"] > div:last-child*/
-  --last-child-position: unset;
-  --last-child-flex: unset;
+  --last-child-position: inheirt;
+  --last-child-flex: inheirt;
 
   /*.MuiDrawer-paper > [role="log"] > div:last-child > div*/
-  --last-child-div-position: unset;
-  --last-child-div-transform: unset;
-  --last-child-div-height: unset;
-  --last-child-div-display: unset;
-  --last-child-div-flex-direction: unset;
+  --last-child-div-position: inheirt;
+  --last-child-div-transform: inheirt;
+  --last-child-div-height: inheirt;
+  --last-child-div-display: inheirt;
+  --last-child-div-flex-direction: inheirt;
 
   /*Use Here for SetPositions*/
   --set-position: inherit;
@@ -82,6 +82,7 @@
   --title-stroke-color: rgb(200, 200, 200);
   --font-color: rgb(255, 255, 255);
   --font-text-shadow: inherit;
+  --font-color-shadow: 0;
   --font-color-fail: rgb(245, 0, 87);
   --font-color-shadow: rgba(255, 255, 255, 1) 0px 0px 2px;
   --font-color-success: rgb(33, 150, 243);
@@ -92,7 +93,7 @@
   --image-radius: 0%;
   --width: 500px;
   --line-clamp: none;/*行数*/
-  --line-height: unset;
+  --line-height: inheirt;
 
   --textbox-top-margin: inherit;
   --textbox-bottom-margin: inherit;
@@ -101,7 +102,8 @@
   --text-overflow: hidden;
   --text-z-index: inherit;
 
-  --log-margin-top: auto;
+  --item-top: auto;
+  --item-bottom: 0;
 }
 
 .MuiDrawer-root>.MuiPaper-root {
@@ -126,12 +128,6 @@ hr {
   border: none;
 }
 
-.MuiListItemText-root {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-start !important;
-}
-
 .MuiListItem-root {
   padding: var(--background-padding);
   background: var(--background-color);
@@ -150,35 +146,30 @@ hr {
   box-shadow: none !important;
 }
 
-.MuiListItemAvatar-root {
-  top: var(--icon-top) !important;
-  bottom: var(--icon-bottom) !important;
-  right: var(--icon-right) !important;
-  position: var(--icon-position) !important;
-  opacity: var(--icon-opacity) !important;
-  z-index: var(--icon-z-index) !important;
-}
+ .MuiListItemAvatar-root {
+   top: var(--icon-top) !important;
+   bottom: var(--icon-bottom) !important;
+   right: var(--icon-right) !important;
+   position: var(--icon-position) !important;
+   opacity: var(--icon-opacity) !important;
+   z-index: var(--icon-z-index) !important;
+ }
 
 .MuiListItemAvatar-root img{
-  position: var(--icon-img-position) !important;
-  top: var(--icon-img-top) !important;
-}
+   position: var(--icon-img-position) !important;
+   top: var(--icon-img-top) !important;
+ }
 
-/* アイコン枠（ListItem 直下の ListItemAvatar） */
-.MuiListItem-root > .MuiListItemAvatar-root {
+div[data-index] > div > div {
   margin: var(--icon-margin-all);
   margin-top: var(--icon-margin-top);
   margin-left: var(--icon-margin-left);
   min-width: var(--icon-min-width);
 }
 
-/* アイコン枠の中の div */
-.MuiListItemAvatar-root > div {
+div[data-index] > div > div > div {
   align-items: var(--align-img);
   display: var(--icon-display);
-  background: transparent !important;
-  width: 100% !important;
-  height: 100% !important;
 }
 
 .MuiListItemAvatar-root .MuiAvatar-root img {
@@ -195,13 +186,31 @@ hr {
   overflow: hidden;
 }
 
+div[data-index] > div > div > div {
+  background: transparent !important;
+  width: 100% !important;
+  height: 100% !important;
+}
+
 .MuiPaper-root {
   background-color: var(--window-background-color);
 }
 
 /*Menu Panel Background*/
 .MuiPaper-elevation6, .MuiPaper-root.MuiPaper-elevation.MuiPaper-elevation6 > form{
-  background: var(--panel-background);
+background: var(--panel-background);
+}
+
+/*SetPositions*/
+.MuiList-root>div {
+  position: var(--set-position) !important;
+}
+
+/*SetPositions*/
+.MuiList-root>div>div {
+  align-items: var(--set-align-items);
+  display: var(--set-display);
+  justify-content: var(--set-justify-content);
 }
 
 .MuiTypography-body2 {
@@ -217,8 +226,21 @@ hr {
   margin-left: var(--textbox-left-margin);
 }
 
-/* 1件分のメッセージ（data-index の直下が ListItem） */
-div[data-index] > .MuiListItem-root {
+.MuiDrawer-paper > [role="log"] > div:last-child {
+  position: var(--last-child-position) !important;
+  position: var(--last-child-position);
+  flex: var(--last-child-flex) !important;
+}
+
+.MuiDrawer-paper > [role="log"] > div:last-child > div {
+  position: var(--last-child-div-position);
+  transform: var(--last-child-div-transform) !important;
+  height: var(--last-child-div-height) !important;
+  display: var(--last-child-div-display) !important;
+  flex-direction: var(--last-child-div-flex-direction) !important;
+}
+
+.MuiList-root>div:nth-child(1)>div>div>div {
   display: var(--display-all);
   height: auto !important;
   min-height: var(--icon-min-height, auto) !important;
@@ -228,7 +250,7 @@ div[data-index] > .MuiListItem-root {
   margin: var(--window-margin);
 }
 
-div[data-index] > .MuiListItem-root:not(:has(.MuiAvatar-root img)) {
+.MuiList-root>div:nth-child(1)>div>div>div:not(:has(.MuiAvatar-root img)) {
   min-height: auto !important;
 }
 
@@ -288,28 +310,14 @@ p.MuiListItemText-secondary {
 
 /*Chat Border*/
 .MuiDivider-root, .MuiDivider-fullWidth{
-  border-style: var(--chat-border) !important;
+border-style: var(--chat-border) !important;
 }
 
-/* ログを下詰めにする（メッセージが少ないとき下に寄る。上詰めにしたい場合は --log-margin-top: 0） */
-.MuiList-root[role="log"] {
-  display: flex;
-  flex-direction: column;
+.MuiList-root>div:nth-child(1) {
+  height: 100% !important;
 }
 
-.MuiList-root[role="log"] > div:first-child {
-  margin-top: var(--log-margin-top, auto);
-  flex-shrink: 0;
-}
-
-/*ScreenPanel / MarkerPanel（base.css のハッシュ付きクラスに依存しない版）
-  画像のみのパネル → ScreenPanel */
-.movable [role="button"] > div[data-dragging]:not(:has(> p)) > img {
-  display: var(--screenPanel-display) !important;
-}
-
-/* テキスト付きのパネル → MarkerPanel */
-.movable [role="button"] > div[data-dragging]:has(> p) > img,
-.movable [role="button"] > div[data-dragging]:has(> p) > p {
-  display: var(--markerPanel-display) !important;
+.MuiList-root>div:nth-child(1)>div {
+  bottom: var(--item-bottom);
+  top: var(--item-top) !important;
 }
