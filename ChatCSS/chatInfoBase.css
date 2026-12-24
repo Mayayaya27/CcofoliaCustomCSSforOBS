@@ -9,7 +9,7 @@
 
   --f-s-m-c-display: none !important;
   --foreground-display: none !important;
-  --screenPanel-display: none !important!;
+  --screenPanel-display: none !important;
   --markerPanel-display: none !important;
   --charaIcon-display: none !important;
   --background-display: none !important;
@@ -42,15 +42,15 @@
 
     /*Use Here for SetPositions*/
   /*.MuiDrawer-paper > [role="log"] > div:last-child*/
-  --last-child-position: inheirt;
-  --last-child-flex: inheirt;
+  --last-child-position: inherit;
+  --last-child-flex: inherit;
 
   /*.MuiDrawer-paper > [role="log"] > div:last-child > div*/
-  --last-child-div-position: inheirt;
-  --last-child-div-transform: inheirt;
-  --last-child-div-height: inheirt;
-  --last-child-div-display: inheirt;
-  --last-child-div-flex-direction: inheirt;
+  --last-child-div-position: inherit;
+  --last-child-div-transform: inherit;
+  --last-child-div-height: inherit;
+  --last-child-div-display: inherit;
+  --last-child-div-flex-direction: inherit;
 
   /*Use Here for SetPositions*/
   --set-position: inherit;
@@ -93,7 +93,7 @@
   --image-radius: 0%;
   --width: 500px;
   --line-clamp: none;/*行数*/
-  --line-height: inheirt;
+  --line-height: inherit;
 
   --textbox-top-margin: inherit;
   --textbox-bottom-margin: inherit;
@@ -103,7 +103,7 @@
   --text-z-index: inherit;
 
   --item-top: auto;
-  --item-bottom: 0;
+  --item-bottom: 110px;
 }
 
 .MuiDrawer-root>.MuiPaper-root {
@@ -202,15 +202,46 @@ background: var(--panel-background);
 }
 
 /*SetPositions*/
-.MuiList-root>div {
+.MuiList-root {
   position: var(--set-position) !important;
 }
 
 /*SetPositions*/
-.MuiList-root>div>div {
+.MuiList-root>div {
   align-items: var(--set-align-items);
   display: var(--set-display);
   justify-content: var(--set-justify-content);
+}
+
+/* チャット表示領域 */
+.MuiDrawer-paper > [role="log"] {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    height: 100% !important;
+}
+
+/* メッセージを格納する親要素 */
+.MuiList-root > div {
+    position: relative !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+
+    height: auto !important;
+    min-height: 100% !important;
+}
+
+/* 各メッセージ */
+.MuiList-root > div > div[data-index] {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    width: 100% !important;
+    flex-shrink: 0 !important;
 }
 
 .MuiTypography-body2 {
@@ -324,3 +355,4 @@ border-style: var(--chat-border) !important;
   bottom: var(--item-bottom);
   top: var(--item-top) !important;
 }
+
