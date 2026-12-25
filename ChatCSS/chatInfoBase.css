@@ -58,6 +58,12 @@
   --set-display: inherit;
   --set-justify-content: inherit;
 
+  /*MuiDrawer-paper > [log]*/
+  --log-display: inherit;
+  --log-flex-direction: inherit;
+  --log-justify-content: inherit;
+  --log-height: inherit;
+
   --icon-display: block;
   --icon-size: 40px;
   --icon-margin-all: inherit;
@@ -207,27 +213,21 @@ background: var(--panel-background);
 }
 
 /*SetPositions*/
-.MuiList-root>div {
-  align-items: var(--set-align-items);
-  display: var(--set-display);
-  justify-content: var(--set-justify-content);
-}
-
 /* チャット表示領域 */
 .MuiDrawer-paper > [role="log"] {
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    height: 100% !important;
+    display: var(--log-display);
+    flex-direction: var(--log-flex-direction);
+    justify-content: var(--log-justify-content);
+    height: var(--log-height);
 }
 
 /* メッセージを格納する親要素 */
 .MuiList-root > div {
     position: relative !important;
-    display: flex !important;
+    display: var(--set-display);
     flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
+    jjustify-content: var(--set-justify-content);
+    align-items: var(--set-align-items);
 
     height: auto !important;
     min-height: 100% !important;
