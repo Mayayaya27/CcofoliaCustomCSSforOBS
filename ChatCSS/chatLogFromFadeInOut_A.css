@@ -8,6 +8,7 @@
   --set-align-items: center;
   --set-justify-content: center;
   --role-log-div-margine-top: auto;
+  --role-log-div-margine-top: 0;
   --window-margin: 5px auto 5px auto;
   
   --background-color: rgba(22, 22, 22, 0.999);
