@@ -57,7 +57,7 @@
   --set-align-items: inherit;
   --set-display: inherit;
   --set-justify-content: inherit;
-  --message-parent-display: inherit;
+  --message-parent-display: block;
 
   --icon-display: block;
   --icon-size: 40px;
@@ -220,29 +220,6 @@ background: var(--panel-background);
     flex-direction: column !important;
     justify-content: center !important;
     height: 100% !important;
-}
-
-/* メッセージを格納する親要素 */
-.MuiList-root > div {
-    position: relative !important;
-    display: var(--message-parent-display) !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
-
-    height: auto !important;
-    min-height: 100% !important;
-}
-
-/* 各メッセージ */
-.MuiList-root > div > div[data-index] {
-    position: relative !important;
-    top: auto !important;
-    left: auto !important;
-    transform: none !important;
-
-    width: 100% !important;
-    flex-shrink: 0 !important;
 }
 
 .MuiTypography-body2 {
