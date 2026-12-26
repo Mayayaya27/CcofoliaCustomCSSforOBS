@@ -7,6 +7,7 @@
   --set-align-items: center;
   --set-display: flex;
   --set-justify-content: center;
+  --window-margin: 5px auto 5px auto;
   
   --background-color: rgba(22, 22, 22, 0.999);
   --font-size: 1.7rem;
