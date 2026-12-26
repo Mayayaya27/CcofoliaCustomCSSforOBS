@@ -103,7 +103,7 @@
   --text-z-index: inherit;
 
   --item-top: auto;
-  --item-bottom: 110px;
+  --item-bottom: 0px;
 }
 
 .MuiDrawer-root>.MuiPaper-root {
