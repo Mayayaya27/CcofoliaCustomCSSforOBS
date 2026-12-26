@@ -3,6 +3,7 @@
 :root{
   --display-all: none;
 
+  --role-log-justify-conetent: center;
   --set-position: unset;
   --set-align-items: center;
   --set-justify-content: center;
