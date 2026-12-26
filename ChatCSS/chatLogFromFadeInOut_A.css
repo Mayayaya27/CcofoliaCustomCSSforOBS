@@ -5,9 +5,7 @@
 
   --set-position: unset;
   --set-align-items: center;
-  --set-display: flex;
   --set-justify-content: center;
-  --message-parent-display: flex;
   --window-margin: 5px auto 5px auto;
   
   --background-color: rgba(22, 22, 22, 0.999);
