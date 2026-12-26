@@ -224,7 +224,7 @@ background: var(--panel-background);
 /* メッセージを格納する親要素 */
 .MuiList-root > div {
     position: relative !important;
-    display: flex !important;
+    display: block !important;
     flex-direction: column !important;
     justify-content: center !important;
     align-items: center !important;
