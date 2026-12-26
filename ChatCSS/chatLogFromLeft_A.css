@@ -1,7 +1,7 @@
 @import url("https://mayayaya27.github.io/CcofoliaCustomCSSforOBS/ChatCSS/chatInfoBase.css");
 
 :root{
-  --window-margin:  auto 5px 5px auto;
+  --window-margin:  auto 5px 5px 5px;
 　--item-top: auto;
   --item-bottom: 0;
   --display-all: none;
