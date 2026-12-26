@@ -53,11 +53,11 @@
   --last-child-div-flex-direction: inherit;
 
   /*Use Here for SetPositions*/
-  --role-log-justify-conetent: flex-end;
   --set-position: inherit;
   --set-align-items: inherit;
-  --set-display: inherit;
-  --set-justify-content: inherit;
+  --set-display: flex;
+  --role-log-justify-conetent: center;
+  --role-log-div-margine-top: auto;
 
   --icon-display: block;
   --icon-size: 40px;
@@ -207,19 +207,24 @@ background: var(--panel-background);
   position: var(--set-position) !important;
 }
 
-/*SetPositions*/
-.MuiList-root>div {
-  align-items: var(--set-align-items);
-  display: var(--set-display);
-  justify-content: var(--set-justify-content);
-}
-
 /* チャット表示領域 */
 .MuiDrawer-paper > [role="log"] {
-  display: flex !important;
+  align-items: var(--set-align-items);
+  display: var(--set-display);
   flex-direction: column !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  overflow-y: auto !important;
   justify-content: var(--role-log-justify-conetent) !important;
   height: 100% !important;
+}
+
+[role="log"] > div {
+  position: relative !important;
+  inset: auto !important;
+  height: auto !important;
+  margin-top: var(--role-log-div-margine-top);
+  flex-shrink: 0;
 }
 
 .MuiTypography-body2 {
