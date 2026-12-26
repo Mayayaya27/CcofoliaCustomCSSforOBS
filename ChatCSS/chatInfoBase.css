@@ -57,6 +57,7 @@
   --set-align-items: inherit;
   --set-display: inherit;
   --set-justify-content: inherit;
+  --message-parent-display: inherit;
 
   --icon-display: block;
   --icon-size: 40px;
@@ -224,7 +225,7 @@ background: var(--panel-background);
 /* メッセージを格納する親要素 */
 .MuiList-root > div {
     position: relative !important;
-    display: block !important;
+    display: var(--message-parent-display) !important;
     flex-direction: column !important;
     justify-content: center !important;
     align-items: center !important;
@@ -311,14 +312,14 @@ p.MuiTypography-root {
   -webkit-line-clamp: var(--line-clamp);
 }
 
-.css-1l6qhgm,
+.css-g4i7ki,
 .MuiTypography-colorPrimary {
   color: var(--font-color-success);
   text-shadow: var(--font-color-success-shadow);
   font-family: var(--font-family);
 }
 
-.css-1j13mke,
+.css-10h2l1d,
 .MuiTypography-colorSecondary {
   color: var(--font-color-fail);
   text-shadow: var(--font-color-fail-shadow);
@@ -351,4 +352,3 @@ border-style: var(--chat-border) !important;
   bottom: var(--item-bottom);
   top: var(--item-top) !important;
 }
-
