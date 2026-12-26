@@ -347,11 +347,8 @@ p.MuiListItemText-secondary {
 border-style: var(--chat-border) !important;
 }
 
-.MuiList-root>div:nth-child(1) {
-  height: 100% !important;
-}
-
-.MuiList-root {
+.MuiListItem-gutters {
   bottom: var(--item-bottom);
   top: var(--item-top) !important;
 }
+
