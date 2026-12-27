@@ -7,7 +7,7 @@
   --set-position: unset;
   --set-align-items: center;
   --set-justify-content: center;
-  --role-log-div-margin-top: 0;
+  --role-log-div-margin-top: -100px;
   --window-margin: 5px auto 5px auto;
   
   --background-color: rgba(255, 255, 255, 0.9);
