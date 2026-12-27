@@ -44,7 +44,7 @@
   --set-align-items: inherit;
   --set-display: flex;
   --role-log-justify-conetent: center;
-  --role-log-div-margine-top: auto;
+  --role-log-div-margin-top: auto;
 
   --icon-display: block;
   --icon-size: 40px;
@@ -209,7 +209,7 @@ background: var(--panel-background);
   position: relative !important;
   inset: auto !important;
   height: auto !important;
-  margin-top: var(--role-log-div-margine-top);
+  margin-top: var(--role-log-div-margin-top);
   flex-shrink: 0;
 }
 
