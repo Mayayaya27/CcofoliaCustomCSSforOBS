@@ -28,7 +28,6 @@
 
 /*Chat*/
   --background-color: rgba(30, 30, 30, 1);
-  --background-padding: 10px 10px 10px 10px;
   --border-color: rgba(250, 250, 250, 0);
   --border-image: url();
   --border-width: 0px;
@@ -39,18 +38,6 @@
   --panel-background: transparent;
 
   --display-all: flex;
-
-    /*Use Here for SetPositions*/
-  /*.MuiDrawer-paper > [role="log"] > div:last-child*/
-  --last-child-position: inherit;
-  --last-child-flex: inherit;
-
-  /*.MuiDrawer-paper > [role="log"] > div:last-child > div*/
-  --last-child-div-position: inherit;
-  --last-child-div-transform: inherit;
-  --last-child-div-height: inherit;
-  --last-child-div-display: inherit;
-  --last-child-div-flex-direction: inherit;
 
   /*Use Here for SetPositions*/
   --set-position: inherit;
@@ -130,7 +117,6 @@ hr {
 }
 
 .MuiListItem-root {
-  padding: var(--background-padding);
   background: var(--background-color);
   border: solid var(--border-width) var(--border-color);
   border-radius: var(--border-radius);
@@ -241,24 +227,8 @@ background: var(--panel-background);
 }
 
 .MuiDrawer-paper > [role="log"] > div:last-child {
-  position: var(--last-child-position) !important;
   position: var(--last-child-position);
   flex: var(--last-child-flex) !important;
-}
-
-.MuiDrawer-paper > [role="log"] > div:last-child > div {
-  position: var(--last-child-div-position);
-  transform: var(--last-child-div-transform) !important;
-  height: var(--last-child-div-height) !important;
-  display: var(--last-child-div-display) !important;
-  flex-direction: var(--last-child-div-flex-direction) !important;
-}
-
-div[data-index] {
-  height: auto !important;
-  min-height: var(--icon-min-height, auto) !important;
-  position: var(--item-position, static) !important;
-  flex-shrink: 0;
 }
 
 div[data-index] > div {
