@@ -252,12 +252,6 @@ p.MuiTypography-root,
   font-family: var(--font-family);
 }
 
-p.MuiTypography-root,
-.MuiTypography-body2{
-  color: var(--font-color);
-  text-shadow: var(--font-text-shadow);
-}
-
 p.MuiTypography-root {
   display: -webkit-box;
   -webkit-box-orient: vertical;
